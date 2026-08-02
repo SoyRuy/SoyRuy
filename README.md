@@ -7,7 +7,7 @@ Building scalable and optimized Roblox systems for over 6 years.
 - Data Persistence (DataStore)
 - AI & Pathfinding
 - Client/Server Architecture
-- Combat Systems
+- Hitboxes
 - Performance Optimization
 
 ## Tech
