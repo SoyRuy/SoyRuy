@@ -1,16 +1,23 @@
-## Hi there 👋
+# Luau Developer
+Building scalable and optimized Roblox systems for over 6 years.
 
-<!--
-**SoyRuy/SoyRuy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Specialties
+- Gameplay Systems
+- Projectile Systems
+- Data Persistence (DataStore)
+- AI & Pathfinding
+- Client/Server Architecture
+- Combat Systems
+- Performance Optimization
 
-Here are some ideas to get you started:
+## Tech
+- Luau
+- Roblox Studio
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently studying **C#** and **C++**.
+
+## Contact
+Discord: im_ruy
+/
+Email: contact.souzadev@gmail.com
